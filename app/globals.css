@@ -1,0 +1,229 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --forest: #65ad91;
+  --action: #34745c;
+  --cream: #fff9ed;
+  --sun: #f5ca70;
+  --sky: #9ccce9;
+  --peach: #f2ab96;
+  --lilac: #d7c9ed;
+  --ink: #29483d;
+  --ink-soft: #64786d;
+  --glass-bg: rgba(255, 255, 255, 0.74);
+  --glass-border: rgba(255, 255, 255, 0.85);
+  --shadow-glass: 0 14px 40px -18px rgba(41, 72, 61, 0.28);
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #eee8db;
+  color: var(--ink);
+  font-family: Inter, "Noto Sans SC", -apple-system, BlinkMacSystemFont, "PingFang SC",
+    "Microsoft YaHei", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.app-viewport {
+  min-height: 100dvh;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  background:
+    radial-gradient(circle at 20% 10%, #f3f7ef 0%, transparent 45%),
+    radial-gradient(circle at 85% 90%, #f6ead4 0%, transparent 50%),
+    #ece6d9;
+}
+
+.app-frame {
+  position: relative;
+  width: 100%;
+  max-width: 430px;
+  min-height: 100dvh;
+  overflow: hidden;
+  background:
+    radial-gradient(120% 80% at 100% 0%, rgba(255, 255, 255, 0.55) 0%, transparent 55%),
+    radial-gradient(100% 60% at 0% 100%, rgba(245, 202, 112, 0.18) 0%, transparent 60%),
+    linear-gradient(168deg, #e6f3ea 0%, #fdf8ec 46%, #f8e9cf 100%);
+}
+
+@media (min-width: 900px) {
+  .app-viewport {
+    align-items: center;
+    padding: 32px 0;
+  }
+  .app-frame {
+    min-height: 0;
+    height: 844px;
+    border-radius: 40px;
+    box-shadow: 0 40px 80px -30px rgba(41, 72, 61, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+  }
+}
+
+.app-scroll {
+  position: absolute;
+  inset: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0 20px calc(64px + env(safe-area-inset-bottom));
+  scrollbar-width: none;
+}
+
+.app-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.glass-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid var(--glass-border);
+  border-radius: 24px;
+  box-shadow: var(--shadow-glass);
+}
+
+.soft-card {
+  background: rgba(255, 255, 255, 0.62);
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  border-radius: 20px;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 58px;
+  padding: 0 24px;
+  border-radius: 24px;
+  background: var(--action);
+  color: #fff;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  box-shadow: 0 12px 24px -14px rgba(52, 116, 92, 0.8);
+  transition: transform 150ms ease, background 150ms ease, box-shadow 150ms ease;
+}
+
+.btn-primary:active {
+  transform: scale(0.985);
+  background: #2c6550;
+}
+
+.btn-primary:disabled {
+  background: #9dbcb0;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 18px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 600;
+  transition: transform 150ms ease, background 150ms ease;
+}
+
+.btn-secondary:active {
+  transform: scale(0.98);
+}
+
+.btn-quiet {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 8px;
+  color: var(--ink-soft);
+  font-size: 14px;
+}
+
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.section-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.page-title {
+  font-size: 26px;
+  line-height: 1.25;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.kid-text {
+  font-size: 19px;
+  line-height: 1.55;
+}
+
+.english-stem {
+  font-size: 21px;
+  line-height: 1.5;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 28px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(41, 72, 61, 0.08);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.fade-up {
+  animation: fade-up 260ms ease-out both;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

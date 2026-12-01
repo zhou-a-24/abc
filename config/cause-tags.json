@@ -1,0 +1,66 @@
+[
+  {
+    "id": "vocab",
+    "name": "单词记忆困难",
+    "shortName": "单词",
+    "color": "sun",
+    "icon": "spell-check",
+    "description": "词义、拼写或词形记不清"
+  },
+  {
+    "id": "grammar",
+    "name": "语法掌握困难",
+    "shortName": "语法",
+    "color": "sky",
+    "icon": "blocks",
+    "description": "语法规则还没掌握牢"
+  },
+  {
+    "id": "misread",
+    "name": "审题理解偏差",
+    "shortName": "审题",
+    "color": "peach",
+    "icon": "eye",
+    "description": "题目要求看错或漏看"
+  },
+  {
+    "id": "reading_locate",
+    "name": "原文信息定位困难",
+    "shortName": "原文定位",
+    "color": "forest",
+    "icon": "map-pin",
+    "description": "知道意思，但没找到原文依据"
+  },
+  {
+    "id": "expression",
+    "name": "表达与搭配困难",
+    "shortName": "表达",
+    "color": "amber",
+    "icon": "message-circle",
+    "description": "用词搭配或句子表达不地道"
+  },
+  {
+    "id": "handwriting",
+    "name": "书写规范问题",
+    "shortName": "书写",
+    "color": "lilac",
+    "icon": "pen-line",
+    "description": "大小写、标点或字母形近"
+  },
+  {
+    "id": "unfinished",
+    "name": "未完成作答",
+    "shortName": "未完成",
+    "color": "neutral",
+    "icon": "circle-dashed",
+    "description": "这道题没有写完"
+  },
+  {
+    "id": "other",
+    "name": "错因尚未明确",
+    "shortName": "待确认",
+    "color": "neutral",
+    "icon": "help-circle",
+    "description": "还需要再观察"
+  }
+]

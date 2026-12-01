@@ -1,0 +1,64 @@
+{
+  "default": {
+    "prompt": "当时遇到什么困难了？",
+    "options": [
+      { "id": "d1", "text": "没看懂题目在问什么", "causeTag": "misread" },
+      { "id": "d2", "text": "单词不认识或拼不出来", "causeTag": "vocab" },
+      { "id": "d3", "text": "知道知识点，但当时想错了", "causeTag": "grammar" }
+    ]
+  },
+  "grammar": {
+    "prompt": "当时遇到什么困难了？",
+    "options": [
+      { "id": "g1", "text": "不知道什么时候要加 s", "causeTag": "grammar" },
+      { "id": "g2", "text": "没看清主语是谁", "causeTag": "misread" },
+      { "id": "g3", "text": "知道规则，但当时想错了", "causeTag": "grammar" },
+      { "id": "g4", "text": "没太看懂句子的意思", "causeTag": "vocab" }
+    ]
+  },
+  "vocab": {
+    "prompt": "这个词当时卡在哪里？",
+    "options": [
+      { "id": "v1", "text": "拼写记不清了", "causeTag": "vocab" },
+      { "id": "v2", "text": "认识，但想不起中文意思", "causeTag": "vocab" },
+      { "id": "v3", "text": "词形变化没想起来", "causeTag": "grammar" },
+      { "id": "v4", "text": "放回句子里就看不懂了", "causeTag": "expression" }
+    ]
+  },
+  "reading_locate": {
+    "prompt": "当时是怎么找答案的？",
+    "options": [
+      { "id": "r1", "text": "没找到题目关键词在原文哪一句", "causeTag": "reading_locate" },
+      { "id": "r2", "text": "找到了句子，但没读懂", "causeTag": "vocab" },
+      { "id": "r3", "text": "题目要求没看仔细", "causeTag": "misread" },
+      { "id": "r4", "text": "凭印象选的，没回原文", "causeTag": "reading_locate" }
+    ]
+  },
+  "expression": {
+    "prompt": "这句当时是怎么想出来的？",
+    "options": [
+      { "id": "e1", "text": "不知道正确的搭配", "causeTag": "expression" },
+      { "id": "e2", "text": "逐字翻译的，语序不对", "causeTag": "expression" },
+      { "id": "e3", "text": "单词会，但不会连成句子", "causeTag": "expression" },
+      { "id": "e4", "text": "题目要求没看清", "causeTag": "misread" }
+    ]
+  },
+  "handwriting": {
+    "prompt": "写的时候发生了什么？",
+    "options": [
+      { "id": "h1", "text": "大小写没注意", "causeTag": "handwriting" },
+      { "id": "h2", "text": "字母写得像别的字母", "causeTag": "handwriting" },
+      { "id": "h3", "text": "标点漏了", "causeTag": "handwriting" },
+      { "id": "h4", "text": "写得急，写完没检查", "causeTag": "handwriting" }
+    ]
+  },
+  "unfinished": {
+    "prompt": "这道题为什么空着了？",
+    "options": [
+      { "id": "u1", "text": "不会做，不知道从哪开始", "causeTag": "other" },
+      { "id": "u2", "text": "时间不够，来不及写", "causeTag": "unfinished" },
+      { "id": "u3", "text": "写了一半，卡住了", "causeTag": "unfinished" },
+      { "id": "u4", "text": "没注意到这题", "causeTag": "misread" }
+    ]
+  }
+}

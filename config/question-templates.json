@@ -1,0 +1,201 @@
+{
+  "spelling": {
+    "type": "fill",
+    "items": [
+      { "stem": "苹果（a 开头）", "answer": "apple" },
+      { "stem": "香蕉（b 开头）", "answer": "banana" },
+      { "stem": "学校（s 开头）", "answer": "school" },
+      { "stem": "朋友（f 开头）", "answer": "friend" },
+      { "stem": "天气（w 开头）", "answer": "weather" },
+      { "stem": "因为（b 开头）", "answer": "because" },
+      { "stem": "图书馆（l 开头）", "answer": "library" },
+      { "stem": "星期六（S 开头）", "answer": "Saturday" },
+      { "stem": "家庭（f 开头）", "answer": "family" },
+      { "stem": "橙子（o 开头）", "answer": "orange" }
+    ]
+  },
+  "word_meaning": {
+    "type": "choice",
+    "items": [
+      { "stem": "apple 的意思是？", "options": ["苹果", "香蕉", "橙子"], "answerIndex": 0 },
+      { "stem": "school 的意思是？", "options": ["医院", "学校", "商店"], "answerIndex": 1 },
+      { "stem": "happy 的意思是？", "options": ["累的", "生气的", "开心的"], "answerIndex": 2 },
+      { "stem": "teacher 的意思是？", "options": ["老师", "学生", "医生"], "answerIndex": 0 },
+      { "stem": "winter 的意思是？", "options": ["夏天", "冬天", "秋天"], "answerIndex": 1 },
+      { "stem": "breakfast 的意思是？", "options": ["午餐", "晚餐", "早餐"], "answerIndex": 2 },
+      { "stem": "garden 的意思是？", "options": ["花园", "厨房", "教室"], "answerIndex": 0 },
+      { "stem": "library 的意思是？", "options": ["博物馆", "图书馆", "体育馆"], "answerIndex": 1 }
+    ]
+  },
+  "collocation": {
+    "type": "fill",
+    "items": [
+      { "stem": "I get ___ at seven.（起床）", "answer": "up" },
+      { "stem": "She looks ___ her sister.（照顾）", "answer": "after" },
+      { "stem": "He is good ___ math.（擅长）", "answer": "at" },
+      { "stem": "Listen ___ the teacher.（听）", "answer": "to" },
+      { "stem": "I go to school ___ bus.（乘公交）", "answer": "by" },
+      { "stem": "Thank you ___ your help.（因为）", "answer": "for" },
+      { "stem": "It's time ___ bed.（该睡觉了）", "answer": "for" },
+      { "stem": "I'm interested ___ science.（对……感兴趣）", "answer": "in" }
+    ]
+  },
+  "be_verb": {
+    "type": "fill",
+    "items": [
+      { "stem": "I ___ a student.", "answer": "am" },
+      { "stem": "She ___ my sister.", "answer": "is" },
+      { "stem": "They ___ happy.", "answer": "are" },
+      { "stem": "It ___ a cat.", "answer": "is" },
+      { "stem": "We ___ in Class Two.", "answer": "are" },
+      { "stem": "You ___ my friend.", "answer": "are" },
+      { "stem": "He ___ tall.", "answer": "is" },
+      { "stem": "My mother ___ a teacher.", "answer": "is" }
+    ]
+  },
+  "third_person": {
+    "type": "verb_form",
+    "items": [
+      { "stem": "Tom ___ (like) apples.", "answer": "likes" },
+      { "stem": "She ___ (watch) TV.", "answer": "watches" },
+      { "stem": "My dad ___ (go) to work.", "answer": "goes" },
+      { "stem": "Lucy ___ (study) English.", "answer": "studies" },
+      { "stem": "He ___ (play) football.", "answer": "plays" },
+      { "stem": "My father ___ (do) the housework.", "answer": "does" },
+      { "stem": "She ___ (have) a new bag.", "answer": "has" },
+      { "stem": "The bird ___ (fly) high.", "answer": "flies" },
+      { "stem": "Amy ___ (read) books.", "answer": "reads" },
+      { "stem": "Mr Li ___ (teach) English.", "answer": "teaches" }
+    ]
+  },
+  "modal_can": {
+    "type": "fill",
+    "items": [
+      { "stem": "She can ___ (swim).", "answer": "swim" },
+      { "stem": "He can ___ (play) basketball.", "answer": "play" },
+      { "stem": "I can't ___ (find) my pen.", "answer": "find" },
+      { "stem": "Can you ___ (help) me?", "answer": "help" },
+      { "stem": "They can ___ (sing) well.", "answer": "sing" },
+      { "stem": "My sister can ___ (dance).", "answer": "dance" },
+      { "stem": "We can ___ (go) now.", "answer": "go" },
+      { "stem": "Can he ___ (ride) a bike?", "answer": "ride" }
+    ]
+  },
+  "present_simple": {
+    "type": "fill",
+    "items": [
+      { "stem": "We ___ (go) to school by bus.", "answer": "go" },
+      { "stem": "He often ___ (read) books.", "answer": "reads" },
+      { "stem": "I ___ (like) apples.", "answer": "like" },
+      { "stem": "They ___ (play) football every day.", "answer": "play" },
+      { "stem": "She ___ (watch) TV in the evening.", "answer": "watches" },
+      { "stem": "My brother ___ (do) his homework at six.", "answer": "does" },
+      { "stem": "We ___ (have) English on Monday.", "answer": "have" },
+      { "stem": "The sun ___ (rise) in the east.", "answer": "rises" }
+    ]
+  },
+  "past_simple": {
+    "type": "fill",
+    "items": [
+      { "stem": "I ___ (play) football yesterday.", "answer": "played" },
+      { "stem": "She ___ (go) to the park last Sunday.", "answer": "went" },
+      { "stem": "We ___ (visit) our grandma last week.", "answer": "visited" },
+      { "stem": "He ___ (have) a good time.", "answer": "had" },
+      { "stem": "They ___ (watch) a movie last night.", "answer": "watched" },
+      { "stem": "My father ___ (buy) a new car two days ago.", "answer": "bought" },
+      { "stem": "I ___ (see) a bird in the tree.", "answer": "saw" },
+      { "stem": "She ___ (study) hard last term.", "answer": "studied" }
+    ]
+  },
+  "present_continuous": {
+    "type": "fill",
+    "items": [
+      { "stem": "He is ___ (read) a book.", "answer": "reading" },
+      { "stem": "They are ___ (run) on the playground.", "answer": "running" },
+      { "stem": "She is ___ (make) a cake.", "answer": "making" },
+      { "stem": "I am ___ (write) a letter.", "answer": "writing" },
+      { "stem": "The cat is ___ (sleep) on the sofa.", "answer": "sleeping" },
+      { "stem": "We are ___ (play) games.", "answer": "playing" },
+      { "stem": "He is ___ (swim) in the pool.", "answer": "swimming" },
+      { "stem": "My mom is ___ (cook) dinner.", "answer": "cooking" }
+    ]
+  },
+  "plural_noun": {
+    "type": "fill",
+    "items": [
+      { "stem": "two ___ (book)", "answer": "books" },
+      { "stem": "three ___ (box)", "answer": "boxes" },
+      { "stem": "many ___ (child)", "answer": "children" },
+      { "stem": "five ___ (apple)", "answer": "apples" },
+      { "stem": "two ___ (man)", "answer": "men" },
+      { "stem": "four ___ (bus)", "answer": "buses" },
+      { "stem": "some ___ (tomato)", "answer": "tomatoes" },
+      { "stem": "three ___ (woman)", "answer": "women" }
+    ]
+  },
+  "personal_pronoun": {
+    "type": "choice",
+    "items": [
+      { "stem": "___ am a girl.", "options": ["I", "He", "She"], "answerIndex": 0 },
+      { "stem": "___ is my brother.", "options": ["He", "She", "I"], "answerIndex": 0 },
+      { "stem": "Please help ___.", "options": ["me", "I", "my"], "answerIndex": 0 },
+      { "stem": "___ are good friends.", "options": ["We", "He", "She"], "answerIndex": 0 },
+      { "stem": "I like ___.", "options": ["he", "him", "his"], "answerIndex": 1 },
+      { "stem": "___ is my mother.", "options": ["She", "He", "It"], "answerIndex": 0 },
+      { "stem": "Can you see ___?", "options": ["they", "them", "their"], "answerIndex": 1 },
+      { "stem": "___ are students.", "options": ["They", "He", "She"], "answerIndex": 0 }
+    ]
+  },
+  "possessive_pronoun": {
+    "type": "fill",
+    "items": [
+      { "stem": "This is ___ (I) book.", "answer": "my" },
+      { "stem": "The pen is ___ (she).", "answer": "hers" },
+      { "stem": "___ (he) name is Tom.", "answer": "His" },
+      { "stem": "That is ___ (we) classroom.", "answer": "our" },
+      { "stem": "The bag is ___ (you).", "answer": "yours" },
+      { "stem": "___ (they) teacher is kind.", "answer": "Their" },
+      { "stem": "Look at ___ (it) tail.", "answer": "its" },
+      { "stem": "This book is ___ (I).", "answer": "mine" }
+    ]
+  },
+  "article": {
+    "type": "choice",
+    "items": [
+      { "stem": "___ apple", "options": ["a", "an", "the"], "answerIndex": 1 },
+      { "stem": "___ book", "options": ["a", "an", "the"], "answerIndex": 0 },
+      { "stem": "I have ___ orange.", "options": ["a", "an", "the"], "answerIndex": 1 },
+      { "stem": "___ sun is bright.", "options": ["A", "An", "The"], "answerIndex": 2 },
+      { "stem": "She is ___ honest girl.", "options": ["a", "an", "the"], "answerIndex": 1 },
+      { "stem": "He plays ___ piano.", "options": ["a", "an", "the"], "answerIndex": 2 },
+      { "stem": "There is ___ egg on the plate.", "options": ["a", "an", "the"], "answerIndex": 1 },
+      { "stem": "I saw ___ dog in the park.", "options": ["a", "an", "the"], "answerIndex": 0 }
+    ]
+  },
+  "preposition": {
+    "type": "choice",
+    "items": [
+      { "stem": "The cat is ___ the chair.（在……下面）", "options": ["under", "on", "in"], "answerIndex": 0 },
+      { "stem": "The book is ___ the desk.（在……上面）", "options": ["on", "in", "under"], "answerIndex": 0 },
+      { "stem": "We have English ___ Monday.（在周一）", "options": ["in", "on", "at"], "answerIndex": 1 },
+      { "stem": "I get up ___ seven.（在七点）", "options": ["in", "on", "at"], "answerIndex": 2 },
+      { "stem": "The ball is ___ the box.（在……里面）", "options": ["in", "on", "under"], "answerIndex": 0 },
+      { "stem": "She sits ___ me.（在……旁边）", "options": ["next to", "under", "behind"], "answerIndex": 0 },
+      { "stem": "The tree is ___ the house.（在……后面）", "options": ["behind", "next to", "in"], "answerIndex": 0 },
+      { "stem": "We go swimming ___ summer.（在夏天）", "options": ["on", "at", "in"], "answerIndex": 2 }
+    ]
+  },
+  "there_be": {
+    "type": "choice",
+    "items": [
+      { "stem": "There ___ a cat under the tree.", "options": ["is", "are", "am"], "answerIndex": 0 },
+      { "stem": "There ___ two books on the desk.", "options": ["is", "are", "am"], "answerIndex": 1 },
+      { "stem": "There ___ some milk in the glass.", "options": ["is", "are", "am"], "answerIndex": 0 },
+      { "stem": "There ___ many students in the classroom.", "options": ["is", "are", "am"], "answerIndex": 1 },
+      { "stem": "There ___ a pen and two books.", "options": ["is", "are", "am"], "answerIndex": 0 },
+      { "stem": "There ___ three apples in the bag.", "options": ["is", "are", "am"], "answerIndex": 1 },
+      { "stem": "___ there a park near here?", "options": ["Is", "Are", "Am"], "answerIndex": 0 },
+      { "stem": "There ___ not any water in the bottle.", "options": ["is", "are", "am"], "answerIndex": 0 }
+    ]
+  }
+}

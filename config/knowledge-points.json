@@ -1,0 +1,306 @@
+[
+  {
+    "id": "spelling",
+    "name": "单词拼写",
+    "category": "vocab",
+    "grades": [3, 4, 5, 6],
+    "summary": "会读、会分音节，拼写就不会只靠死记。",
+    "rules": [
+      "先按音节把单词拆开：ap-ple、win-ter。",
+      "读一遍、遮住、写一遍、再对照，比反复抄更有效。",
+      "容易漏的字母单独圈出来：because 里的 au。"
+    ],
+    "examples": [
+      { "en": "apple", "zh": "苹果：ap-ple 两个音节" },
+      { "en": "because", "zh": "因为：be-cause，注意中间是 au" }
+    ],
+    "commonMistakes": ["按字母顺序背，不会按音节记", "写完不回头对照原词"],
+    "practiceEnabled": true,
+    "symbol": "Aa"
+  },
+  {
+    "id": "word_meaning",
+    "name": "基础词义",
+    "category": "vocab",
+    "grades": [3, 4, 5, 6],
+    "summary": "一个词先记住最常用的意思，再记第二个。",
+    "rules": [
+      "先记这个词最常用的一个意思，别一次记五个。",
+      "把词放进一个短句里记：I have a book.",
+      "遇到熟词新义，先按句子猜，再查证。"
+    ],
+    "examples": [
+      { "en": "I have a new book.", "zh": "我有一本新书。book = 书" },
+      { "en": "Look at the book on the desk.", "zh": "看桌上的那本书。" }
+    ],
+    "commonMistakes": ["只背中文对应词，不看句子", "一个词记太多义项，反而混淆"],
+    "practiceEnabled": true,
+    "symbol": "词"
+  },
+  {
+    "id": "collocation",
+    "name": "常见固定搭配",
+    "category": "vocab",
+    "grades": [4, 5, 6],
+    "summary": "有些词天生是一起出现的，拆开就不顺。",
+    "rules": [
+      "把搭配当成一个整体记：get up、look after、be good at。",
+      "介词跟着动词一起背，别单独记。",
+      "造一个自己的句子，比抄十遍更容易记住。"
+    ],
+    "examples": [
+      { "en": "I get up at seven.", "zh": "我七点起床。get up = 起床" },
+      { "en": "She is good at English.", "zh": "她擅长英语。be good at = 擅长" }
+    ],
+    "commonMistakes": ["把 get up 拆成 get 和 up 分别记", "漏掉搭配里的介词"],
+    "practiceEnabled": true,
+    "symbol": "＋"
+  },
+  {
+    "id": "be_verb",
+    "name": "be 动词",
+    "category": "grammar",
+    "grades": [3, 4, 5],
+    "summary": "am / is / are 跟着主语走：我用 am，你用 are，他她它用 is。",
+    "rules": [
+      "I 后面用 am；you、we、they 后面用 are。",
+      "he、she、it 和单个的人或物后面用 is。",
+      "否定在 be 后加 not：is not / are not / am not。"
+    ],
+    "examples": [
+      { "en": "I am a student.", "zh": "我是一名学生。" },
+      { "en": "They are my friends.", "zh": "他们是我的朋友。" }
+    ],
+    "commonMistakes": ["把 I 和 is 连用", "否定句里漏掉 be 动词"],
+    "practiceEnabled": true,
+    "symbol": "be"
+  },
+  {
+    "id": "third_person",
+    "name": "第三人称单数",
+    "category": "grammar",
+    "grades": [4, 5, 6],
+    "summary": "主语是 he / she / it 等第三人称单数时，动词通常要变化。",
+    "rules": [
+      "一般情况直接加 s：play → plays。",
+      "以 s、x、ch、sh、o 结尾加 es：watch → watches。",
+      "辅音字母 + y 结尾，变 y 为 ies：study → studies。"
+    ],
+    "examples": [
+      { "en": "He plays football every day.", "zh": "他每天踢足球。" },
+      { "en": "She watches TV at night.", "zh": "她晚上看电视。" },
+      { "en": "Lucy studies English.", "zh": "露西学英语。" }
+    ],
+    "commonMistakes": ["主语是 he / she 时动词忘了加 s", "study 直接加 s 写成 studys"],
+    "practiceEnabled": true,
+    "symbol": "s"
+  },
+  {
+    "id": "modal_can",
+    "name": "情态动词 can",
+    "category": "grammar",
+    "grades": [3, 4, 5],
+    "summary": "can 后面的动词永远用原形，不变形。",
+    "rules": [
+      "can + 动词原形：can swim，不说 can swims。",
+      "否定写 cannot 或 can't。",
+      "疑问句把 can 放到句首：Can you...?"
+    ],
+    "examples": [
+      { "en": "She can swim.", "zh": "她会游泳。" },
+      { "en": "I can't find my pen.", "zh": "我找不到我的笔。" }
+    ],
+    "commonMistakes": ["can 后面给动词加了 s", "把 can 当成 be 动词用"],
+    "practiceEnabled": true,
+    "symbol": "can"
+  },
+  {
+    "id": "present_simple",
+    "name": "一般现在时",
+    "category": "grammar",
+    "grades": [4, 5, 6],
+    "summary": "说习惯、事实、经常发生的事，用一般现在时。",
+    "rules": [
+      "主语是 I / you / we / they，动词用原形。",
+      "主语是第三人称单数，动词加 s 或 es。",
+      "常见时间词：every day、usually、often。"
+    ],
+    "examples": [
+      { "en": "We go to school by bus.", "zh": "我们坐公交上学。" },
+      { "en": "He often reads books.", "zh": "他经常读书。" }
+    ],
+    "commonMistakes": ["看到 every day 却用了进行时", "主语和动词的单复数不匹配"],
+    "practiceEnabled": true,
+    "symbol": "do"
+  },
+  {
+    "id": "past_simple",
+    "name": "一般过去时",
+    "category": "grammar",
+    "grades": [4, 5, 6],
+    "summary": "说过去发生的事，动词要变成过去式。",
+    "rules": [
+      "规则动词加 ed：play → played。",
+      "不规则动词要单独记：go → went，have → had。",
+      "常见时间词：yesterday、last week、two days ago。"
+    ],
+    "examples": [
+      { "en": "I played football yesterday.", "zh": "我昨天踢了足球。" },
+      { "en": "She went to the park last Sunday.", "zh": "她上周日去了公园。" }
+    ],
+    "commonMistakes": ["规则动词和不规则动词混用", "句中有 yesterday 却用原形"],
+    "practiceEnabled": true,
+    "symbol": "ed"
+  },
+  {
+    "id": "present_continuous",
+    "name": "现在进行时",
+    "category": "grammar",
+    "grades": [4, 5, 6],
+    "summary": "说此刻正在做的事：be 动词 + 动词 ing。",
+    "rules": [
+      "结构是 am / is / are + doing。",
+      "一般直接加 ing：read → reading。",
+      "以不发音 e 结尾去 e 加 ing：make → making；重读闭音节双写：run → running。"
+    ],
+    "examples": [
+      { "en": "He is reading a book.", "zh": "他正在读书。" },
+      { "en": "They are running on the playground.", "zh": "他们正在操场上跑步。" }
+    ],
+    "commonMistakes": ["漏掉 be 动词", "run 写成 runing"],
+    "practiceEnabled": true,
+    "symbol": "ing"
+  },
+  {
+    "id": "plural_noun",
+    "name": "名词单复数",
+    "category": "grammar",
+    "grades": [3, 4, 5],
+    "summary": "一个以上的人或物，名词通常要变复数。",
+    "rules": [
+      "一般加 s：book → books。",
+      "以 s、x、ch、sh 结尾加 es：box → boxes。",
+      "特殊变化单独记：child → children，man → men。"
+    ],
+    "examples": [
+      { "en": "I have two books.", "zh": "我有两本书。" },
+      { "en": "There are three boxes.", "zh": "有三个盒子。" }
+    ],
+    "commonMistakes": ["two 后面名词忘了变复数", "box 直接加 s"],
+    "practiceEnabled": true,
+    "symbol": "s"
+  },
+  {
+    "id": "personal_pronoun",
+    "name": "人称代词",
+    "category": "grammar",
+    "grades": [3, 4, 5],
+    "summary": "I / you / he / she / it / we / they，各管各的位置。",
+    "rules": [
+      "做主语用主格：I、he、she、we、they。",
+      "做宾语用宾格：me、him、her、us、them。",
+      "I 在任何位置都大写。"
+    ],
+    "examples": [
+      { "en": "She is my sister.", "zh": "她是我的姐姐。" },
+      { "en": "Please help me.", "zh": "请帮帮我。" }
+    ],
+    "commonMistakes": ["主格宾格混用", "i 忘记大写"],
+    "practiceEnabled": true,
+    "symbol": "I"
+  },
+  {
+    "id": "possessive_pronoun",
+    "name": "物主代词",
+    "category": "grammar",
+    "grades": [4, 5, 6],
+    "summary": "my / your / his / her / its / our / their，表示“谁的”。",
+    "rules": [
+      "后面有名词用形容词性物主代词：my book。",
+      "后面没有名词用名词性物主代词：It's mine。",
+      "its 不加撇号；it's 是 it is。"
+    ],
+    "examples": [
+      { "en": "This is my book.", "zh": "这是我的书。" },
+      { "en": "The bag is hers.", "zh": "这个包是她的。" }
+    ],
+    "commonMistakes": ["my 和 mine 混用", "its 写成 it's"],
+    "practiceEnabled": true,
+    "symbol": "my"
+  },
+  {
+    "id": "article",
+    "name": "冠词",
+    "category": "grammar",
+    "grades": [3, 4, 5],
+    "summary": "a / an 表示“一个”，the 表示“这个、那个”。",
+    "rules": [
+      "辅音音素开头用 a：a book。",
+      "元音音素开头用 an：an apple、an hour。",
+      "特指或上文提过的人或物用 the。"
+    ],
+    "examples": [
+      { "en": "I see an apple on the table.", "zh": "我看到桌上有一个苹果。" },
+      { "en": "The boy is my brother.", "zh": "那个男孩是我弟弟。" }
+    ],
+    "commonMistakes": ["an 和 a 只看首字母不看发音", "可数名词单数前漏冠词"],
+    "practiceEnabled": true,
+    "symbol": "a/an"
+  },
+  {
+    "id": "preposition",
+    "name": "常见介词",
+    "category": "grammar",
+    "grades": [3, 4, 5, 6],
+    "summary": "in / on / under / behind，先把位置关系想清楚。",
+    "rules": [
+      "in 表示在……里面，on 表示在……上面。",
+      "under 是下面，behind 是后面，next to 是旁边。",
+      "时间上：in the morning，on Monday，at seven。"
+    ],
+    "examples": [
+      { "en": "The cat is under the chair.", "zh": "猫在椅子下面。" },
+      { "en": "We have English on Monday.", "zh": "我们周一有英语课。" }
+    ],
+    "commonMistakes": ["in / on 位置关系混淆", "时间介词 in / on / at 乱用"],
+    "practiceEnabled": true,
+    "symbol": "in"
+  },
+  {
+    "id": "there_be",
+    "name": "there be 句型",
+    "category": "grammar",
+    "grades": [4, 5, 6],
+    "summary": "表示“某处有某物”，be 动词跟着后面的名词走。",
+    "rules": [
+      "单数或不可数用 There is：There is a cat。",
+      "复数用 There are：There are two cats。",
+      "就近原则：There is a pen and two books."
+    ],
+    "examples": [
+      { "en": "There is a park near my home.", "zh": "我家附近有一个公园。" },
+      { "en": "There are many flowers in the garden.", "zh": "花园里有很多花。" }
+    ],
+    "commonMistakes": ["复数名词前用 There is", "把 there be 和 have 混用"],
+    "practiceEnabled": true,
+    "symbol": "there"
+  },
+  {
+    "id": "reading_locate",
+    "name": "阅读定位策略",
+    "category": "strategy",
+    "grades": [3, 4, 5, 6],
+    "summary": "先圈关键词，再回原文找那一句，最后对照题目要求。",
+    "rules": [
+      "读题时圈出人名、时间、地点等关键词。",
+      "带着关键词回原文扫读，找到对应句子划出来。",
+      "答案必须能在原文找到依据，不凭印象选。"
+    ],
+    "examples": [
+      { "en": "Question: When does Tom play football?", "zh": "先圈 When，再回原文找时间词。" }
+    ],
+    "commonMistakes": ["凭印象作答，不回原文", "只看到相同单词就选，忽略句意"],
+    "practiceEnabled": false,
+    "symbol": "?"
+  }
+]
